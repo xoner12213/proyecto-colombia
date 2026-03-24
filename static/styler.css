@@ -1,0 +1,118 @@
+/* ... (manten tus estilos de body y header antiguos si quieres) ... */
+
+/* Estilos de la página principal (Catálogo) */
+.grid-animales {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.btn-detalle {
+  display: inline-block;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* Estilos de la página de Detalle Individual */
+.header-detalle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.btn-volver {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.vista-detalle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.col-imagen img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.col-texto h2 {
+  color: #2c3e50;
+  margin-top: 20px;
+}
+
+.caract {
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+/* Estilos del Buscador */
+.buscador {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.buscador input {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  width: 300px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.btn-buscar {
+  background-color: #f1c40f;
+  color: #2c3e50;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-buscar:hover {
+  background-color: #f39c12;
+}
+
+.btn-limpiar {
+  background-color: #e74c3c;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+}
